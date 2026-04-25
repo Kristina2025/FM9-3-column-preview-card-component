@@ -34,8 +34,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [github repo](https://github.com/Kristina2025/FM9-3-column-preview-card-component)
+- Live Site URL: [solution on Netlify](https://fm9-3-column-preview-cards-component.netlify.app/)
 
 ## My process
 
@@ -48,7 +48,7 @@ Users should be able to:
 
 ### What I learned
 
-This project didn't include an <h1>, so I added a visually hidden heading to improve accessibility for screanreaders. The utility class below removes the element from the visual layout but keeps it available for screenreaders:
+This project didn't include an h1 element, so I added a visually hidden heading to improve accessibility for screanreaders. The utility class below removes the element from the visual layout but keeps it available for screenreaders:
 
 ```css
 .visually-hidden {
