@@ -21,6 +21,7 @@ body {
   justify-content: center;
   align-items: center;
   padding: 1.5rem;
+  background-color: var(--color-gray-100);
 }
 
 .card {
@@ -31,20 +32,32 @@ body {
   flex-direction: column;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .card__column {
   padding: 3.156rem 3rem;
 }
 
-.card__column:nth-of-type(1) {
+.card__sedans {
   background-color: var(--color-gold-500);
   border-radius: 8px 8px 0 0;
 }
 
-.card__column:nth-of-type(2) {
+.card__suvs {
   background-color: var(--color-cyan-800);
 }
 
-.card__column:nth-of-type(3) {
+.card__luxury {
   background-color: var(--color-green-950);
   border-radius: 0 0 8px 8px;
 }
@@ -72,6 +85,9 @@ body {
 }
 
 .card__btn {
+  display: block;
+  text-decoration: none;
+  text-align: center;
   margin-top: 1.5rem;
   width: 9.188rem;
   border-radius: 25rem;
@@ -89,31 +105,34 @@ body {
     color 0.2s ease;
 }
 
-.card__column:nth-of-type(1) .card__btn {
+.card__sedans .card__btn {
   color: var(--color-gold-500);
 }
 
-.card__column:nth-of-type(2) .card__btn {
+.card__suvs .card__btn {
   color: var(--color-cyan-800);
 }
 
-.card__column:nth-of-type(3) .card__btn {
+.card__luxury .card__btn {
   color: var(--color-green-950);
 }
 
-.card__column:nth-of-type(1) .card__btn:hover {
+.card__sedans .card__btn:hover,
+.card__sedans .card__btn:focus-visible {
   background-color: var(--color-gold-500);
   border-color: var(--color-white);
   color: var(--color-white);
 }
 
-.card__column:nth-of-type(2) .card__btn:hover {
+.card__suvs .card__btn:hover,
+.card__suvs .card__btn:focus-visible {
   background-color: var(--color-cyan-800);
   border-color: var(--color-white);
   color: var(--color-white);
 }
 
-.card__column:nth-of-type(3) .card__btn:hover {
+.card__luxury .card__btn:hover,
+.card__luxury .card__btn:focus-visible {
   background-color: var(--color-green-950);
   border-color: var(--color-white);
   color: var(--color-white);
@@ -142,11 +161,11 @@ body {
     padding: 2.969rem;
   }
 
-  .card__column:nth-of-type(1) {
+  .card__sedans {
     border-radius: 8px 0 0 8px;
   }
 
-  .card__column:nth-of-type(3) {
+  .card__luxury {
     border-radius: 0 8px 8px 0;
   }
 
